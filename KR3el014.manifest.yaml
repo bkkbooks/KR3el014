@@ -1,0 +1,1166 @@
+canonical_identifier: bkk:krp/KR3el014/v1
+canonical_location: https://kanripo.org/bkk/KR3el014/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 救傷秘旨
+  identifiers:
+    krp: KR3el014
+  tags:
+    kr-categories: KR3el
+  source:
+    repository: tls-texts
+    path: data/tls/KR3el014.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3el014_000.yaml, hash: 'sha256:dd50aa8b6e6b00572ebab31ef4d5731bfbad54768ea118523a29bb38c263e36d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3el014_000.markers.yaml, hash: 'sha256:9d7e165c0f2df8a9bee32f17253c5b0439a3f2c3786a823ef4488d2ddfa10da2'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 218
+  label: 管序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d3.h1s1
+    span:
+    - front
+    - 218
+    - 608
+  label: 黃序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 10560
+  label: 總論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4d4
+    span:
+    - body
+    - 317
+    - 1030
+  label: 十二時氣血流注歌
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d6
+    span:
+    - body
+    - 395
+    - 438
+  label: 發散方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d7
+    span:
+    - body
+    - 438
+    - 532
+  label: 十三味總方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d8
+    span:
+    - body
+    - 532
+    - 587
+  label: 十四味加減方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d9
+    span:
+    - body
+    - 587
+    - 740
+  label: 七釐散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d10
+    span:
+    - body
+    - 740
+    - 914
+  label: 飛龍奪命丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d4d11
+    span:
+    - body
+    - 914
+    - 1030
+  label: 地鱉紫金丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4d5
+    span:
+    - body
+    - 1030
+    - 3422
+  label: 三十六大穴圖說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4d6
+    span:
+    - body
+    - 3422
+    - 4769
+  label: 少林寺秘傳內外損傷主方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d6d10
+    span:
+    - body
+    - 4707
+    - 4769
+  label: 損傷補藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4d7
+    span:
+    - body
+    - 4769
+    - 10560
+  label: 王瑞柏損傷用藥論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d4
+    span:
+    - body
+    - 5125
+    - 5162
+  label: 十全大補湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d5
+    span:
+    - body
+    - 5162
+    - 5186
+  label: 四物湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d6
+    span:
+    - body
+    - 5186
+    - 5213
+  label: 四君子湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d7
+    span:
+    - body
+    - 5213
+    - 5246
+  label: 八珍湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d8
+    span:
+    - body
+    - 5246
+    - 5309
+  label: 補中益氣湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d9
+    span:
+    - body
+    - 5309
+    - 5333
+  label: 六君子湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d10
+    span:
+    - body
+    - 5333
+    - 5374
+  label: 加味承氣湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d11
+    span:
+    - body
+    - 5374
+    - 5414
+  label: 加味四物湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d12
+    span:
+    - body
+    - 5414
+    - 5450
+  label: 逍遙散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d13
+    span:
+    - body
+    - 5450
+    - 5461
+  label: 異功散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d14
+    span:
+    - body
+    - 5461
+    - 5483
+  label: 獨參湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d15
+    span:
+    - body
+    - 5483
+    - 5531
+  label: 六味湯
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d16
+    span:
+    - body
+    - 5531
+    - 5577
+  label: 托裡散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d17
+    span:
+    - body
+    - 5577
+    - 5629
+  label: 奪命回陽方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d18
+    span:
+    - body
+    - 5629
+    - 5846
+  label: 跌打損傷三方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d19
+    span:
+    - body
+    - 5846
+    - 5947
+  label: 人中白散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d20
+    span:
+    - body
+    - 5947
+    - 6011
+  label: 又打死方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d21
+    span:
+    - body
+    - 6011
+    - 6101
+  label: 救死活命丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d22
+    span:
+    - body
+    - 6101
+    - 6465
+  label: 花蕊石丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d23
+    span:
+    - body
+    - 6465
+    - 7034
+  label: 三黃寶蠟
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d24
+    span:
+    - body
+    - 7034
+    - 7176
+  label: 青城山仙傳接骨方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d25
+    span:
+    - body
+    - 7176
+    - 7312
+  label: 腫痛圍藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d26
+    span:
+    - body
+    - 7312
+    - 7355
+  label: 損傷筋骨方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d27
+    span:
+    - body
+    - 7355
+    - 7420
+  label: 損骨方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d28
+    span:
+    - body
+    - 7420
+    - 7478
+  label: 脫骨斷筋方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d29
+    span:
+    - body
+    - 7478
+    - 7615
+  label: 接骨藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d30
+    span:
+    - body
+    - 7615
+    - 7709
+  label: 整骨麻藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d31
+    span:
+    - body
+    - 7709
+    - 7770
+  label: 外敷麻藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d32
+    span:
+    - body
+    - 7770
+    - 7860
+  label: 經驗正骨丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d33
+    span:
+    - body
+    - 7860
+    - 7898
+  label: 一釐丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d34
+    span:
+    - body
+    - 7898
+    - 7937
+  label: 破傷風方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d35
+    span:
+    - body
+    - 7937
+    - 8107
+  label: 仙傳膏
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d36
+    span:
+    - body
+    - 8107
+    - 8181
+  label: 斷臂斷指方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d37
+    span:
+    - body
+    - 8181
+    - 8222
+  label: 斷指方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d38
+    span:
+    - body
+    - 8222
+    - 8274
+  label: 喉傷未斷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d39
+    span:
+    - body
+    - 8274
+    - 8327
+  label: 八寶丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d40
+    span:
+    - body
+    - 8327
+    - 8385
+  label: 舌斷唇傷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d41
+    span:
+    - body
+    - 8385
+    - 8470
+  label: 洪寶丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d42
+    span:
+    - body
+    - 8470
+    - 8518
+  label: 四季金瘡藥
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d43
+    span:
+    - body
+    - 8518
+    - 8568
+  label: 三黃散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d44
+    span:
+    - body
+    - 8568
+    - 8640
+  label: 春合口藥粉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d45
+    span:
+    - body
+    - 8640
+    - 8679
+  label: 三黃敗毒散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d46
+    span:
+    - body
+    - 8679
+    - 8741
+  label: 夏合口藥粉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d47
+    span:
+    - body
+    - 8741
+    - 8778
+  label: 溫涼散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d48
+    span:
+    - body
+    - 8778
+    - 8853
+  label: 秋合口藥粉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d49
+    span:
+    - body
+    - 8853
+    - 8881
+  label: 消風敗毒散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d50
+    span:
+    - body
+    - 8881
+    - 8925
+  label: 冬合口藥粉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d51
+    span:
+    - body
+    - 8925
+    - 8981
+  label: 蠶蛾散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d52
+    span:
+    - body
+    - 8981
+    - 9035
+  label: 刀箭傷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d53
+    span:
+    - body
+    - 9035
+    - 9105
+  label: 見血生
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d54
+    span:
+    - body
+    - 9105
+    - 9192
+  label: 拔毒生肌
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d55
+    span:
+    - body
+    - 9192
+    - 9256
+  label: 神效生肌散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d56
+    span:
+    - body
+    - 9256
+    - 9293
+  label: 四龍丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d57
+    span:
+    - body
+    - 9293
+    - 9299
+  label: 五龍丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d58
+    span:
+    - body
+    - 9299
+    - 9327
+  label: 木耳灰
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d59
+    span:
+    - body
+    - 9327
+    - 9371
+  label: 六龍丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d60
+    span:
+    - body
+    - 9371
+    - 9417
+  label: 生肌定痛散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d61
+    span:
+    - body
+    - 9417
+    - 9481
+  label: 刀口生肌散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d62
+    span:
+    - body
+    - 9481
+    - 9584
+  label: 合口長肉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d63
+    span:
+    - body
+    - 9584
+    - 9695
+  label: 金瘡鐵扇散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d64
+    span:
+    - body
+    - 9695
+    - 9745
+  label: 拔箭鏃方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d65
+    span:
+    - body
+    - 9745
+    - 9819
+  label: 神效七釐散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d66
+    span:
+    - body
+    - 9819
+    - 9848
+  label: 銃子傷肉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d67
+    span:
+    - body
+    - 9848
+    - 9946
+  label: 外敷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d68
+    span:
+    - body
+    - 9946
+    - 9995
+  label: 毒箭傷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d69
+    span:
+    - body
+    - 9995
+    - 10099
+  label: 鐵針入肉方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d70
+    span:
+    - body
+    - 10099
+    - 10200
+  label: 人咬傷方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d71
+    span:
+    - body
+    - 10200
+    - 10498
+  label: 筋骨閃挫膏藥方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d4.d7d72
+    span:
+    - body
+    - 10498
+    - 10560
+  label: 壯筋骨丸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.h1s1
+    span:
+    - body
+    - 10560
+    - 21856
+  label: 救傷秘旨續刻
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5d2
+    span:
+    - body
+    - 10566
+    - 12656
+  label: 跌打損傷辨生死訣
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d2d48
+    span:
+    - body
+    - 11323
+    - 12509
+  label: 仙授外傷見血主方
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d2d49
+    span:
+    - body
+    - 12509
+    - 12542
+  label: 外敷生肌散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d2d50
+    span:
+    - body
+    - 12542
+    - 12656
+  label: 補唇方法
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5d3
+    span:
+    - body
+    - 12656
+    - 13255
+  label: 破傷總錄
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d3d4
+    span:
+    - body
+    - 13130
+    - 13161
+  label: 玉貞散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d3d5
+    span:
+    - body
+    - 13161
+    - 13255
+  label: 風流散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5d4
+    span:
+    - body
+    - 13255
+    - 16783
+  label: 整骨接骨夾縛手法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d46
+    span:
+    - body
+    - 16233
+    - 16270
+  label: 聖神散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d47
+    span:
+    - body
+    - 16270
+    - 16302
+  label: 桃花散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d48
+    span:
+    - body
+    - 16302
+    - 16364
+  label: 消風散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d49
+    span:
+    - body
+    - 16364
+    - 16422
+  label: 辛香散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d50
+    span:
+    - body
+    - 16422
+    - 16455
+  label: 安髓散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d51
+    span:
+    - body
+    - 16455
+    - 16469
+  label: 白金散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d52
+    span:
+    - body
+    - 16469
+    - 16491
+  label: 淮烏散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d53
+    span:
+    - body
+    - 16491
+    - 16530
+  label: 痹藥昏昏散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d54
+    span:
+    - body
+    - 16530
+    - 16554
+  label: 住痛散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d55
+    span:
+    - body
+    - 16554
+    - 16613
+  label: 活血住痛散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d56
+    span:
+    - body
+    - 16613
+    - 16689
+  label: 尋痛住痛散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d57
+    span:
+    - body
+    - 16689
+    - 16761
+  label: 加減活血住痛散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d4d58
+    span:
+    - body
+    - 16761
+    - 16783
+  label: 黑神散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5d5
+    span:
+    - body
+    - 16783
+    - 21856
+  label: 輕重損傷按穴治法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d152
+    span:
+    - body
+    - 21084
+    - 21309
+  label: 萬應紅玉膏
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d153
+    span:
+    - body
+    - 21309
+    - 21364
+  label: 白玉膏
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d154
+    span:
+    - body
+    - 21364
+    - 21409
+  label: 神效內傷丸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d155
+    span:
+    - body
+    - 21409
+    - 21469
+  label: 尋痛丸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d156
+    span:
+    - body
+    - 21469
+    - 21535
+  label: 尋傷丸
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d157
+    span:
+    - body
+    - 21535
+    - 21579
+  label: 順風散
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d158
+    span:
+    - body
+    - 21579
+    - 21736
+  label: 保命丹
+  type: section
+  level: 3
+- ref:
+    seq: 0
+    marker_id: KR3el014_jc_000-d5.d5d159
+    span:
+    - body
+    - 21736
+    - 21856
+  label: 保安萬靈丹
+  type: section
+  level: 3
+hash: sha256:82adbdc65c41778760b5fbdfb61d80ac928c683112a3403685ea7504cb7c1eed
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
