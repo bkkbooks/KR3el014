@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3el014/v1
 canonical_location: https://kanripo.org/bkk/KR3el014/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 救傷秘旨
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3el014_000.yaml, hash: 'sha256:78ab34a3c781c3d29058638ae821191399663bf0fbb12603d744eb8226e5b68d'}
+  - {seq: 0, filename: KR3el014_000.yaml, hash: 'sha256:3544d20afb3449a3984e02bc19d28edf08e122b7426fb1f83f909b33abfe2346'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el014_000.markers.yaml, hash: 'sha256:a57078a59356b0b79d168cd922380391945a5948cc11cc3d5d52e529faa27c66'}
+  - {seq: 0, role: markers, filename: assets/KR3el014_000.markers.yaml, hash: 'sha256:ac5a893dc129a964c781653a3f6bc4111b90aec4adaaafd22672587976b536a0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1160,4 +1160,7 @@ table_of_contents:
   label: 保安萬靈丹
   type: section
   level: 3
-hash: sha256:be9f769b53c1c92bf17614f2c4ccba7d79afd4f887f929bc238cf2582c6cf201
+hash: sha256:3f91c707220ef3e5b287380d2f4bbf731e5d2e8d43cff00ba1e6d7623ca4bf5a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
