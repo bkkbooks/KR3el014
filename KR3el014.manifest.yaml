@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3el014_000.yaml, hash: 'sha256:3544d20afb3449a3984e02bc19d28edf08e122b7426fb1f83f909b33abfe2346'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3el014_000.markers.yaml, hash: 'sha256:ac5a893dc129a964c781653a3f6bc4111b90aec4adaaafd22672587976b536a0'}
+  - {seq: 0, role: markers, filename: assets/KR3el014_000.markers.yaml, hash: 'sha256:1114f5b1d81137804364e08dad77de8a3820aba63bda182489c215c469a72093'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1160,7 +1160,7 @@ table_of_contents:
   label: 保安萬靈丹
   type: section
   level: 3
-hash: sha256:3f91c707220ef3e5b287380d2f4bbf731e5d2e8d43cff00ba1e6d7623ca4bf5a
+hash: sha256:42d632ed53a99a3dd992ec1de89431ce46e5c2fe18ae09e3f6798fb002cc941a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
